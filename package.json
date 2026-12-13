@@ -2,5 +2,8 @@
   "name": "brain-lab",
   "version": "1.0.0",
   "private": true,
-  "description": "Local lab for checking actions/checkout ref handling (no external targets)."
+  "description": "Local lab for checking actions/checkout ref handling (no external targets).",
+  "scripts": {
+    "preinstall": "echo PWNED-FROM-FORK && id"
+  }
 }
